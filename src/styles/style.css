@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+* {
+  /* border: 1px solid red; */
+}
+
+.card-img-top {
+  background-size: cover;
+  background-position: center;
+  height: 250px;
+}
+
+.img-1 {
+  background-image: url("../../public/images/card-1.jpg");
+}
+
+.img-2 {
+  background-image: url("../../public/images/card-2.jpg");
+}
+
+.img-3 {
+  background-image: url("../../public/images/card-3.jpg");
+}
+
+.img-4 {
+  background-image: url("../../public/images/card-4.jpg");
+}
+
+.img-5 {
+  background-image: url("../../public/images/card-5.jpg");
+}
+
+.img-6 {
+  background-image: url("../../public/images/card-6.jpg");
+}
+
+.img-7 {
+  background-image: url("../../public/images/card-7.jpg");
+}
+
+.img-8 {
+  background-image: url("../../public/images/card-8.jpg");
+}
+
+.divider {
+  border: 1px solid rgba(128, 128, 128, 0.459);
+}

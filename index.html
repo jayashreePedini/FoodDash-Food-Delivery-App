@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FoodDash</title>
+    <link rel="stylesheet" href="./src/styles/style.css" />
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- Boostrap CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header class="px-20 py-7 flex items-center justify-between">
+      <div class="logo font-bold text-xl">
+        <span
+          class="bi bi-fork-knife bg-orange-500 text-white p-2 rounded me-2"
+        ></span>
+        FoodDash
+      </div>
+      <nav class="text-gray-500 flex gap-4">
+        <span class="text-orange-600">Home</span>
+        <span>Restaurants</span>
+        <span>Offers</span>
+        <span>Support</span>
+      </nav>
+      <div
+        class="search-box text-gray-400 bg-gray-200 px-3 py-2 w-99 rounded-full"
+      >
+        <span class="bi bi-search me-2"></span>
+        Search your favourite dish
+      </div>
+      <div class="buttons flex align-items-center gap-4 ms-5">
+        <span class="bi bi-cart-fill text-gray-500 relative">
+          <span
+            class="bg-orange-500 text-white font-bold text-xs px-1 rounded-full absolute top-[-4px] right-[-12px]"
+            >2</span
+          >
+        </span>
+        <div
+          class="primary-btn bg-orange-500 w-fit px-4 py-2 rounded-full font-bold text-white"
+        >
+          Login
+        </div>
+      </div>
+    </header>
+
+    <!-- BANNER -->
+    <article>
+      <div
+        id="carouselExample"
+        class="carousel slide"
+        data-bs-ride="carousel"
+        data-bs-interval="3000"
+      >
+        <div class="carousel-indicators">
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            data-bs-slide-to="0"
+            class="active rounded rounded-circle"
+            style="width: 10px; height: 10px"
+            aria-current="true"
+            aria-label="Slide 1"
+          ></button>
+          <button
+            type="button"
+            data-bs-target="#carouselExample"
+            class="rounded rounded-circle"
+            style="width: 10px; height: 10px"
+            data-bs-slide-to="1"
+            aria-label="Slide 2"
+          ></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="banner bg-orange-100 grid grid-cols-2 h-[500px]">
+              <div
+                class="left flex flex-col items-start justify-center px-[120px]"
+              >
+                <div
+                  class="tag bg-orange-200 text-orange-600 font-bold w-fit p-1 px-2 rounded-full text-xs"
+                >
+                  LIMITED OFFER
+                </div>
+                <div class="text-6xl leading-6 font-bold leading-tight">
+                  50% OFF on your <br />
+                  <span class="text-orange-500">First Order</span>
+                </div>
+                <p class="text-gray-600 mt-3">
+                  Use code: FIRSTFOOD to grab your discount.
+                </p>
+                <div
+                  class="primary-btn bg-orange-500 w-fit px-4 py-2 rounded-full font-bold text-white mt-4"
+                >
+                  Order Now
+                </div>
+              </div>
+              <div
+                class="right overflow-hidden flex items-center justify-center"
+              >
+                <img
+                  src="./public/images/banner-img.jpg"
+                  class="w-[450px] h-[400px] object-cover"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="banner bg-green-100 grid grid-cols-2 h-[500px]">
+              <div
+                class="left flex flex-col items-start justify-center px-[120px]"
+              >
+                <div
+                  class="tag bg-green-200 text-green-600 font-bold w-fit p-1 px-2 rounded-full text-xs"
+                >
+                  LIMITED OFFER
+                </div>
+                <div class="text-6xl leading-6 font-bold leading-tight">
+                  20% OFF on<br />
+                  <span class="text-green-500">Asian Dishes</span>
+                </div>
+                <p class="text-green-600 mt-3">
+                  Use code: ASIANFOOD to grab your discount.
+                </p>
+                <div
+                  class="primary-btn bg-green-500 w-fit px-4 py-2 rounded-full font-bold text-white mt-4"
+                >
+                  Order Now
+                </div>
+              </div>
+              <div
+                class="right overflow-hidden flex items-center justify-center"
+              >
+                <img
+                  src="./public/images/banner-img2.jpg"
+                  class="w-[450px] h-[400px] object-cover"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- CARDS -->
+    <section class="px-20 mt-20">
+      <div class="section-header flex items-center justify-between">
+        <div class="left">
+          <h3 class="fw-bold">Featured Food Items</h3>
+          <p class="text-gray-500">Hand-picked deliciousness just for you</p>
+        </div>
+        <div class="right font-bold text-orange-500 text-sm">
+          View All <span class="bi bi-arrow-right font-bold"></span>
+        </div>
+      </div>
+      <div class="section-body mt-4 mb-5">
+        <div class="row">
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top img-1 position-relative">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.8</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Classic Mix Veg Pizza</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Pizza Hut - 20-30 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$12.99</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top img-2 position-relative">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.7</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Creamy Penne Alfredo</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Italian Bistro • 25–35 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$11.49</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top position-relative img-3">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.8</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Double Cheese Beef Burger</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Burger King • 20–30 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$13.99</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top position-relative img-4">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.6</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Spicy Chicken Wrap</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Subway • 15–25 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$9.99</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5">
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top img-5 position-relative">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.5</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Margherita Pizza</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Domino’s • 20–30 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$10.99</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top img-6 position-relative">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.9</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Chicken Biryani Bowl</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Biryani House • 30–40 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$14.99</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top position-relative img-7">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.4</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Veggie Delight Sandwich</h5>
+                <p class="card-text text-sm text-gray-500">
+                  Subway • 15–20 mins
+                </p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$8.49</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card">
+              <div class="card-img-top position-relative img-8">
+                <span
+                  class="bi bi-star-fill me-2 text-yellow-500 bg-white px-1 py-1 rounded position-absolute top-3 right-1"
+                >
+                  <span class="fw-bold text-black">4.7</span></span
+                >
+              </div>
+              <div class="card-body">
+                <h5 class="card-title fw-bold">Crispy Fried Chicken</h5>
+                <p class="card-text text-sm text-gray-500">KFC • 20–30 mins</p>
+                <div class="buttons flex items-center justify-between">
+                  <p class="text-orange-600 fw-bold text-2xl">$12.49</p>
+                  <a href="#" class="btn btn-secondary"
+                    ><span class="bi bi-plus"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-600 text-white py-20 px-20">
+      <div class="row">
+        <div class="col">
+          <div class="logo font-bold text-xl mb-4">
+            <span
+              class="bi bi-fork-knife bg-orange-500 text-white p-2 rounded me-2"
+            ></span>
+            FoodDash
+          </div>
+          <p class="text-sm text-gray-400">
+            Delicious food from your favourite restaurants delivered straight to
+            your doorstep.
+          </p>
+        </div>
+        <div class="col">
+          <h6>Our Services</h6>
+          <ul class="text-sm text-gray-400 ml-[-32px] mt-4">
+            <li class="mb-2">Home Delivery</li>
+            <li class="mb-2">Corporate Catering</li>
+            <li class="mb-2">Bulk Orders</li>
+            <li class="mb-2">Exclusive Offers</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h6>Company</h6>
+          <ul class="text-sm text-gray-400 ml-[-32px] mt-4">
+            <li class="mb-2">About Us</li>
+            <li class="mb-2">Contact Us</li>
+            <li class="mb-2">Terms of Service</li>
+            <li class="mb-2">Privacy Policy</li>
+          </ul>
+        </div>
+        <div class="col">
+          <h6>Follow Us</h6>
+          <div class="icons flex gap-4 mt-4">
+            <span
+              class="bi bi-facebook bg-gray-700 px-2 py-1 rounded-full text-2xl"
+            ></span>
+            <span
+              class="bi bi-instagram bg-gray-700 px-2 py-1 rounded-full text-2xl"
+            ></span>
+            <span
+              class="bi bi-twitter bg-gray-700 px-2 py-1 rounded-full text-2xl"
+            ></span>
+          </div>
+          <p class="mt-4">Newsletter</p>
+          <div class="flex rounded overflow-hidden">
+            <div class="px-3 py-2 text-sm bg-gray-700 w-60">Email Address</div>
+            <span
+              class="bi bi-send-fill bg-orange-500 text-white flex items-center px-3 rounded"
+            ></span>
+          </div>
+        </div>
+      </div>
+      <div class="divider mt-5 mb-5"></div>
+      <p class="text-xs text-gray-400 text-center">
+        @2026 FoodDash. All right reserved.
+      </p>
+    </footer>
+  </body>
+</html>
